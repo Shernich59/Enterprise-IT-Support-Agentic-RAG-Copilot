@@ -8,7 +8,7 @@ A knowledge-grounded IT support assistant built with Python, FastAPI, LangGraph 
 ![Pinecone](https://img.shields.io/badge/Pinecone-Vector_Database-343434)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-> **Project status:** Tutorial-based learning implementation. Local setup and end-to-end behavior are still being validated. See [Acknowledgements](#acknowledgements).
+> **Project status:** Learning implementation. Local setup and end-to-end behavior are still being validated.
 
 ## Overview
 
